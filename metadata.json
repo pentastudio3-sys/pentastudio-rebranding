@@ -1,0 +1,6 @@
+{
+  "name": "Pentastudio",
+  "description": "Platform katalog mockup digital berkualitas studio untuk desainer grafis: kaos, gelas mug, topi, ID card, dan logo dengan Smart Object 4K.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
