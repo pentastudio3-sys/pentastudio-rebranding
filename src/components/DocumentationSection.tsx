@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Maximize2, X } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 interface DocumentationItem {
   id: string;
@@ -19,7 +20,7 @@ const DOCUMENTATION_ITEMS: DocumentationItem[] = [
     category: 'Kegiatan Lapangan',
     caption:
       'Aktivitas pemasaran langsung produk kuliner dengan kemasan berlabel dan media promosi hasil karya tim Penta Studio.',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_2.18.10_PM_dae6ddf6.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-02_at_2.18.10_PM_dae6ddf6.jpeg'),
     fit: 'cover',
     frameBgClass: 'bg-gray-100',
     spanClass: 'lg:col-span-6',
@@ -30,7 +31,7 @@ const DOCUMENTATION_ITEMS: DocumentationItem[] = [
     category: 'Produksi Produk',
     caption:
       'Hasil pengemasan higienis puluhan porsi Risol Mayo dan Risol Ayam Suir sebelum dipasarkan di area sekolah.',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_2.18.36_PM_d3d9e686.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-02_at_2.18.36_PM_d3d9e686.jpeg'),
     fit: 'cover',
     frameBgClass: 'bg-gray-100',
     spanClass: 'lg:col-span-6',
@@ -41,7 +42,7 @@ const DOCUMENTATION_ITEMS: DocumentationItem[] = [
     category: 'Stiker & Kemasan',
     caption:
       'Stiker kemasan bulat custom Cemillicios lengkap dengan identitas Instagram @pentaastudioo dan kontak pemesanan.',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-12-07_at_4.16.57_PM_ae78de31.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-07_at_4.16.57_PM_ae78de31.jpeg'),
     fit: 'contain',
     frameBgClass: 'bg-black',
     spanClass: 'lg:col-span-4',
@@ -52,7 +53,7 @@ const DOCUMENTATION_ITEMS: DocumentationItem[] = [
     category: 'Desain Promosi',
     caption:
       'Desain poster promosi Risol Ayam Suir untuk pemesanan di depan Lab DKV SMKN 4 Penajam Paser Utara.',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_3.41.39_PM__2__64768101.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-02_at_3.41.39_PM__2__64768101.jpeg'),
     fit: 'contain',
     frameBgClass: 'bg-[#4B0808]',
     spanClass: 'lg:col-span-4',
@@ -63,7 +64,7 @@ const DOCUMENTATION_ITEMS: DocumentationItem[] = [
     category: 'Desain Promosi',
     caption:
       'Desain poster promosi Risol Mayo dengan informasi harga paket dan lokasi pengambilan depan Lab DKV.',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_3.41.39_PM__3__94c024c8.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-02_at_3.41.39_PM__3__94c024c8.jpeg'),
     fit: 'contain',
     frameBgClass: 'bg-[#4B0808]',
     spanClass: 'lg:col-span-4',

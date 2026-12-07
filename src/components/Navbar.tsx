@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 interface NavbarProps {
   onStartFree: () => void;
@@ -26,7 +27,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onStartFree }) => {
           className="flex items-center gap-2.5 font-display text-lg font-bold tracking-[-0.02em] text-[#111827] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D4ED8]"
         >
           <img
-            src="/assets/pentastudio-icon.png"
+            src={assetUrl('/assets/pentastudio-icon.png')}
             alt="Logo Penta Studio"
             className="h-8 w-auto shrink-0 object-contain"
           />

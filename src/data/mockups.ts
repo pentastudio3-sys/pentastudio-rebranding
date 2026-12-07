@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl';
+
 export type MockupCategory = 'Semua' | 'Kaos' | 'Gelas Mug' | 'Topi' | 'ID Card' | 'Logo';
 
 export type VectorMockupVariant =
@@ -38,12 +40,13 @@ export interface MockupItem {
   highlights: string[];
 }
 
-export const HERO_COLLAGE_IMAGE =
-  '/assets/aistudio/WhatsApp_Image_2026-10-19_at_10.47.18_AM__1__d9f77c45.jpeg';
+export const HERO_COLLAGE_IMAGE = assetUrl(
+  '/assets/aistudio/WhatsApp_Image_2026-10-19_at_10.47.18_AM__1__d9f77c45.jpeg'
+);
 
-export const PENTASTUDIO_LOGO_URL = '/assets/pentastudio-logo.png';
-export const PENTASTUDIO_LOGO_WHITE_URL = '/assets/pentastudio-logo-white.png';
-export const PENTASTUDIO_LOGO_GOLD_URL = '/assets/pentastudio-logo-gold.png';
+export const PENTASTUDIO_LOGO_URL = assetUrl('/assets/pentastudio-logo.png');
+export const PENTASTUDIO_LOGO_WHITE_URL = assetUrl('/assets/pentastudio-logo-white.png');
+export const PENTASTUDIO_LOGO_GOLD_URL = assetUrl('/assets/pentastudio-logo-gold.png');
 
 export const CATEGORIES: MockupCategory[] = [
   'Semua',
@@ -68,7 +71,7 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     fileSize: '184 MB',
     layersCount: 14,
     smartObjectSize: '2800 × 3400 px',
-    imageUrl: '/src/assets/images/mockup_kaos_oversize_1796192977885.jpg',
+    imageUrl: assetUrl('/src/assets/images/mockup_kaos_oversize_1796192977885.jpg'),
     logoPlacement: {
       leftPct: 50,
       topPct: 43,
@@ -99,7 +102,7 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     fileSize: '142 MB',
     layersCount: 11,
     smartObjectSize: '2400 × 1200 px',
-    imageUrl: '/src/assets/images/mockup_mug_keramik_1796192978067.jpg',
+    imageUrl: assetUrl('/src/assets/images/mockup_mug_keramik_1796192978067.jpg'),
     logoPlacement: {
       leftPct: 48.5,
       topPct: 54,
@@ -131,7 +134,7 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     fileSize: '158 MB',
     layersCount: 12,
     smartObjectSize: '1280 × 2040 px',
-    imageUrl: '/src/assets/images/mockup_idcard_lanyard_1796192980355.jpg',
+    imageUrl: assetUrl('/src/assets/images/mockup_idcard_lanyard_1796192980355.jpg'),
     logoPlacement: {
       leftPct: 57,
       topPct: 62,
@@ -163,7 +166,7 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     fileSize: '148 MB',
     layersCount: 10,
     smartObjectSize: '1900 × 1300 px',
-    imageUrl: '/src/assets/images/mockup_topi_trucker_mesh_1796195211899.jpg',
+    imageUrl: assetUrl('/src/assets/images/mockup_topi_trucker_mesh_1796195211899.jpg'),
     logoPlacement: {
       leftPct: 43,
       topPct: 40,

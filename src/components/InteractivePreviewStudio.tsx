@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Download, RotateCcw, Upload } from 'lucide-react';
 import { SAMPLE_LOGOS } from '../data/mockups';
+import { assetUrl } from '../utils/assetUrl';
 
 export type PreviewSurfaceKey = 'kaos' | 'mug' | 'topi' | 'idcard';
 
@@ -25,7 +26,7 @@ const SURFACE_CONFIGS: SurfaceConfig[] = [
   {
     key: 'kaos',
     label: 'Kaos Oversize',
-    imageUrl: '/src/assets/images/mockup_kaos_oversize_1796192977885.jpg',
+    imageUrl: assetUrl('/src/assets/images/mockup_kaos_oversize_1796192977885.jpg'),
     basePlacement: {
       leftPct: 50,
       topPct: 45,
@@ -37,7 +38,7 @@ const SURFACE_CONFIGS: SurfaceConfig[] = [
   {
     key: 'mug',
     label: 'Gelas Mug',
-    imageUrl: '/src/assets/images/mockup_mug_keramik_1796192978067.jpg',
+    imageUrl: assetUrl('/src/assets/images/mockup_mug_keramik_1796192978067.jpg'),
     basePlacement: {
       leftPct: 49,
       topPct: 54,
@@ -49,7 +50,7 @@ const SURFACE_CONFIGS: SurfaceConfig[] = [
   {
     key: 'topi',
     label: 'Topi Trucker Mesh',
-    imageUrl: '/src/assets/images/mockup_topi_trucker_mesh_1796195211899.jpg',
+    imageUrl: assetUrl('/src/assets/images/mockup_topi_trucker_mesh_1796195211899.jpg'),
     basePlacement: {
       leftPct: 43,
       topPct: 40,
@@ -61,7 +62,7 @@ const SURFACE_CONFIGS: SurfaceConfig[] = [
   {
     key: 'idcard',
     label: 'ID Card',
-    imageUrl: '/src/assets/images/mockup_idcard_lanyard_1796192980355.jpg',
+    imageUrl: assetUrl('/src/assets/images/mockup_idcard_lanyard_1796192980355.jpg'),
     basePlacement: {
       leftPct: 58,
       topPct: 62,

@@ -1,4 +1,5 @@
 import React from 'react';
+import { assetUrl } from '../utils/assetUrl';
 
 interface TeamMember {
   id: string;
@@ -14,7 +15,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     id: 'marisya-adzany',
     index: '01',
     name: 'Marisya Adzany',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.49_e5baf374.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.49_e5baf374.jpeg'),
     scale: 1.3,
     origin: '47% 100%',
   },
@@ -22,7 +23,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     id: 'iswadin',
     index: '02',
     name: 'Iswadin',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.52_8da11867.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.52_8da11867.jpeg'),
     scale: 1.18,
     origin: '51% 100%',
   },
@@ -30,7 +31,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     id: 'okta-adi-pratama',
     index: '03',
     name: 'Okta Adi Pratama',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.51__1__5826e214.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.51__1__5826e214.jpeg'),
     scale: 1.38,
     origin: '50% 100%',
   },
@@ -38,7 +39,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     id: 'eva-siti-nur-hazizah',
     index: '04',
     name: 'Eva Siti Nur Hazizah',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.51_121e59c4.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.51_121e59c4.jpeg'),
     scale: 1.28,
     origin: '49% 100%',
   },
@@ -46,7 +47,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     id: 'ahnap-rafi-al-muzaki',
     index: '05',
     name: 'Ahnap Rafi Al Muzaki',
-    imageUrl: '/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.50_5f7be909.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/WhatsApp_Image_2026-09-16_at_13.30.50_5f7be909.jpeg'),
     scale: 1.44,
     origin: '54% 100%',
   },
